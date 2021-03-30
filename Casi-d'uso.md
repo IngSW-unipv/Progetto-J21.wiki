@@ -14,6 +14,7 @@ precondizioni: nel caso dell'applicazione il cliente deve essere autenticato.
 garanzia di successo: il viaggiatore riceve il proprio acquisto, le informazioni relative alla transazione vengono registrate.
 
 Scenario principale di successo: 
+
  1-Il cliente si interfaccia al sistema
  2-Il cliente seleziona la linea che vuole utilizzare
  3-Il cliente seleziona il tipo di biglietto desiderato e il numero
@@ -22,6 +23,7 @@ Scenario principale di successo:
  6-Il sistema eroga il biglietto e registra la vendita
 
 Estensioni:
+
 5. a. Il cliente seleziona il pagamento in contanti, se necessario il sistema eroga il 
       resto
    b. Il cliente seleziona il pagamento con carta di credito, inserisce le 
@@ -33,11 +35,13 @@ Estensioni:
       cliente.
 
 Requisiti speciali: 
+
 *touch screen
 *possibilità di visualizzare il testo in 2 lingue
 *...
 
 Elenco delle varianti tecnologiche e dei dati:
+
 5. b. Le informazioni sulla carta di credito sono inserite tramite touch screen
 6. b. Il biglietto digitale è in formato PDF 
 
