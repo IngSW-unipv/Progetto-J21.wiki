@@ -1,4 +1,4 @@
-**ELABORA ACQUISTO**
+**UC1: ELABORA ACQUISTO**
 
 Portata: emettitrice di biglietti
 
@@ -53,6 +53,6 @@ Elenco delle varianti tecnologiche e dei dati:
 6. b. Il biglietto digitale è in formato PDF 
 
 
-**CONVALIDA BIGLIETTO**: Un _cliente_ accede al sistema per convalidare un biglietto precedentemente acquistato. Il sistema mostra la durata di validità del biglietto e le informazioni sulla convalida. Il _cliente_ può convalidare una sola volta il biglietto e usarlo entro i limiti di validità.
+**UC2: CONVALIDA BIGLIETTO**: Un _cliente_ accede al sistema per convalidare un biglietto precedentemente acquistato. Il sistema mostra la durata di validità del biglietto e le informazioni sulla convalida. Il _cliente_ può convalidare una sola volta il biglietto e usarlo entro i limiti di validità.
 
-**CONTROLLO BIGLIETTO**: Il _controllore_ richiede il biglietto al _cliente_. _Il controllore_ accede al sistema, inserisce i dati del biglietto e ne verifica la validità. Il sistema memorizza l'avvenuto controllo salvando i dati del biglietto e l'ID del controllore.
+**UC3: CONTROLLO BIGLIETTO**: Il _controllore_ richiede il biglietto al _cliente_. _Il controllore_ accede al sistema, inserisce i dati del biglietto e ne verifica la validità. Il sistema memorizza l'avvenuto controllo salvando i dati del biglietto e l'ID del controllore.
