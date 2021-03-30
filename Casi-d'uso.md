@@ -40,7 +40,7 @@ Estensioni:
       La biglietteria virtuale autorizza il pagamento, in caso contrario lo rifiuta
 
 6. a. L'emettitrice verifica la presenza di carta e inchiostro per la stampa. Se va 
-      tutto a buon fine stampa il biglietto fisico.
+      tutto a buon fine stampa il biglietto fisico, i caso contrario segnala l'errore.
 
    b. L'applicazione genera un biglietto digitale e lo salva nell'area personale del 
       viaggiatore.
