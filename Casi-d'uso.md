@@ -67,4 +67,4 @@ Per ogni procedura di acquisto
 **UC2: CONVALIDA BIGLIETTO**: Un _viaggiatore_ accede alla biglietteria virtuale per convalidare un biglietto precedentemente acquistato. La biglietteria virtuale mostra la durata di validità del biglietto e le informazioni sulla convalida. Il _viaggiatore_ può convalidare una sola volta il biglietto e usarlo entro i limiti di validità.
 
 
-**UC3: CONTROLLO BIGLIETTO**: Il _controllore_ richiede il biglietto al _viaggiatore_. _Il controllore_ accede all'applicazione, inserisce i dati del biglietto e ne verifica la validità. La biglietteria virtuale memorizza l'avvenuto controllo salvando i dati del biglietto e l'ID del controllore.
+**UC3: CONTROLLO BIGLIETTO**: Il _controllore_ richiede il biglietto al _viaggiatore_. _Il controllore_ accede al sistema di controllo, inserisce i dati del biglietto e ne verifica la validità. Il sistema di controllo memorizza l'avvenuta verifica salvando i dati del biglietto e l'ID del controllore tramite database.
