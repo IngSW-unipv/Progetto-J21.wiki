@@ -1,4 +1,5 @@
 **ELABORA ACQUISTO**
+
 portata: emettitrice di biglietti
 livello: obiettivo utente
 attore primario: cliente
@@ -8,12 +9,12 @@ parti interessate e interessi:
 precondizioni: nel caso dell'applicazione il cliente deve essere autenticato.
 garanzia di successo: il viaggiatore riceve il proprio acquisto, le informazioni relative alla transazione vengono registrate.
 scenario principale di successo: 
-1-Il cliente si interfaccia al sistema
-2-Il cliente seleziona la linea che vuole utilizzare
-3-Il cliente seleziona il tipo di biglietto desiderato e il numero
-4-Il sistema mostra il totale da pagare
-5-Il cliente paga e il sistema gestisce il pagamento
-6-Il sistema eroga il biglietto e registra la vendita
+ 1-Il cliente si interfaccia al sistema
+ 2-Il cliente seleziona la linea che vuole utilizzare
+ 3-Il cliente seleziona il tipo di biglietto desiderato e il numero
+ 4-Il sistema mostra il totale da pagare
+ 5-Il cliente paga e il sistema gestisce il pagamento
+ 6-Il sistema eroga il biglietto e registra la vendita
 Estensioni:
 5. a. Il cliente seleziona il pagamento in contanti, se necessario il sistema eroga il 
       resto
@@ -30,10 +31,6 @@ requisiti speciali:
 elenco delle varianti tecnologiche e dei dati:
 5. b. Le informazioni sulla carta di credito sono inserite tramite touch screen
 6. b. Il biglietto digitale è in formato PDF 
-
-
-
-
 
 
 **CONVALIDA BIGLIETTO**: Un _cliente_ accede al sistema per convalidare un biglietto precedentemente acquistato. Il sistema mostra la durata di validità del biglietto e le informazioni sulla convalida. Il _cliente_ può convalidare una sola volta il biglietto e usarlo entro i limiti di validità.
