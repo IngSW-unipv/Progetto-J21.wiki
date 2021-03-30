@@ -16,10 +16,15 @@ garanzia di successo: il viaggiatore riceve il proprio acquisto, le informazioni
 Scenario principale di successo: 
 
  1-Il cliente si interfaccia al sistema
+
  2-Il cliente seleziona la linea che vuole utilizzare
+
  3-Il cliente seleziona il tipo di biglietto desiderato e il numero
+
  4-Il sistema mostra il totale da pagare
+
  5-Il cliente paga e il sistema gestisce il pagamento
+
  6-Il sistema eroga il biglietto e registra la vendita
 
 Estensioni:
@@ -37,7 +42,9 @@ Estensioni:
 Requisiti speciali: 
 
 *touch screen
+
 *possibilità di visualizzare il testo in 2 lingue
+
 *...
 
 Elenco delle varianti tecnologiche e dei dati:
