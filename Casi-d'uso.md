@@ -66,4 +66,4 @@
 
 ***
 
-**UC3: CONTROLLO BIGLIETTO**: Il _Ticket Inspector_ richiede il biglietto al _Traveler_. _Ticket Inspector_ accede al sistema di controllo, inserisce i dati del _Ticket_ e ne verifica la validità. Il sistema di controllo memorizza l'avvenuta verifica salvando i dati del _Ticket_ e l'ID del _Ticket Inspector_ tramite database.
+**UC3: CONTROLLO BIGLIETTO**: Il _Ticket Inspector_ richiede il biglietto al _Traveler_. _Ticket Inspector_ accede al _Control System_, inserisce i dati del _Ticket_ e ne verifica la validità. Il _Control System_ memorizza l'avvenuta verifica salvando i dati del _Ticket_ e l'ID del _Ticket Inspector_ tramite database.
