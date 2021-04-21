@@ -9,3 +9,6 @@
 **Ticket Inspector:** E' il membro del personale che verifica la convalida dei titoli di viaggio.
 
 **Control System:** E' l'interfaccia tramite la quale il controllore svolge il suo lavoro.
+
+**Sale:** E' la singola procedura di vendita elaborata dalla biglietteria.
+
