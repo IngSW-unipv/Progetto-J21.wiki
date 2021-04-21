@@ -8,7 +8,7 @@
 
 **Parti interessate e Interessi**:
 
-* _Traveler_: vuole acquistare uno o più biglietti. Vuole un rendiconto dei suoi acquisti. Vuole poter visualizzare gli articoli acquistabili e i loro prezzi.
+* _Traveler_: vuole acquistare uno o più biglietti (_Ticket_). Vuole un rendiconto dei suoi acquisti. Vuole poter visualizzare gli articoli acquistabili e i loro prezzi.
 
 * _Transport Company_: società di trasporto, che vuole registrare le transazioni effettuate.
 
@@ -18,53 +18,52 @@
 
 **Scenario principale di successo**: 
 
- 1. Il _Traveler_ si interfaccia alla _Electronic Ticketing System_
+ 1. Il _Traveler_ si interfaccia all' _Electronic Ticketing System_
 
- 2- Il viaggiatore seleziona la linea che vuole utilizzare
+ 2. Il _Traveler_ seleziona il tipo di _Ticket_ desiderato e la quantità
 
- 3- Il viaggiatore seleziona il tipo di biglietto desiderato e il numero
+ 3. L' _Electronic Ticketing System_ mostra il totale da pagare
 
- 4- La biglietteria virtuale mostra il totale da pagare
+ 4. Il _Traveler_ paga e l' _Electronic Ticketing System_ gestisce il pagamento
 
- 5- Il viaggiatore paga e la biglietteria virtuale gestisce il pagamento
+ 5. L'_Electronic Ticketing System_ eroga il _Ticket_ e registra la vendita (_Sale_)
 
- 6- La biglietteria virtuale eroga il biglietto e registra la vendita
+**Estensioni**:
 
-Estensioni:
-
-5. a. Il viaggiatore seleziona il pagamento in contanti, se necessario l'emettitrice 
+4. a. Il _Traveler_ seleziona il pagamento in contanti, se necessario l' _Electronic Ticketing System_ 
       eroga il resto.
 
-   b. Il viaggiatore seleziona il pagamento con carta di credito, inserisce le 
-      informazioni. 
-      La biglietteria virtuale autorizza il pagamento, in caso contrario lo rifiuta
+   b. Il _Traveler_ seleziona il pagamento con carta di credito e inserisce le informazioni necessarie. 
+      L' _Electronic Ticketing System_ autorizza il pagamento, se le informazioni non sono corrette lo rifiuta.
 
-6. a. L'emettitrice verifica la presenza di carta e inchiostro per la stampa. Se va 
-      tutto a buon fine stampa il biglietto fisico, i caso contrario segnala l'errore.
+5. a. L'_Electronic Ticketing System_ verifica la presenza di carta e inchiostro per la stampa. Se vi sono le condizioni 
+      per effettuare la stampa, viene stampato il _Ticket_ e l'operazione va a buon fine; in caso contrario, viene
+      segnalato l'errore.
 
-   b. L'applicazione genera un biglietto digitale e lo salva nell'area personale del 
-      viaggiatore.
+   b. L'_App_ genera un biglietto digitale e lo salva nell'area personale del _Traveler_.
 
-Requisiti speciali: 
+**Requisiti speciali**: 
 
-*touch screen
+* touch screen
 
-*possibilità di visualizzare il testo in 2 lingue
+* possibilità di visualizzare il testo in due lingue (italiano e inglese)
 
-*...
+* ...
 
-Elenco delle varianti tecnologiche e dei dati:
+**Elenco delle varianti tecnologiche e dei dati**:
 
-5. b. Le informazioni sulla carta di credito sono inserite tramite touch screen
-6. b. Il biglietto digitale è in formato PDF 
+4. b. Le informazioni sulla carta di credito sono inserite tramite touch screen.
+5. b. Il biglietto digitale è in formato PDF.
 
-Frequenza di ripetizione:
-
-Per ogni procedura di acquisto
+**Frequenza di ripetizione**: Per ogni procedura di acquisto.
 
 
+***
 
-**UC2: CONVALIDA BIGLIETTO**: Un _viaggiatore_ accede alla biglietteria virtuale per convalidare un biglietto precedentemente acquistato. La biglietteria virtuale mostra la durata di validità del biglietto e le informazioni sulla convalida. Il _viaggiatore_ può convalidare una sola volta il biglietto e usarlo entro i limiti di validità.
+
+**UC2: CONVALIDA BIGLIETTO**: Un _Traveler_ accede all' _Electronic Ticketing System_ per convalidare un _Ticket_ precedentemente acquistato. L' _Electronic Ticketing System_ mostra la durata di validità del _Ticket_ e le informazioni sulla convalida. Il _Traveler_ può convalidare una sola volta il biglietto e usarlo entro i limiti di validità.
 
 
-**UC3: CONTROLLO BIGLIETTO**: Il _controllore_ richiede il biglietto al _viaggiatore_. _Il controllore_ accede al sistema di controllo, inserisce i dati del biglietto e ne verifica la validità. Il sistema di controllo memorizza l'avvenuta verifica salvando i dati del biglietto e l'ID del controllore tramite database.
+***
+
+**UC3: CONTROLLO BIGLIETTO**: Il _Ticket Inspector_ richiede il biglietto al _Traveler_. _Ticket Inspector_ accede al sistema di controllo, inserisce i dati del _Ticket_ e ne verifica la validità. Il sistema di controllo memorizza l'avvenuta verifica salvando i dati del _Ticket_ e l'ID del _Ticket Inspector_ tramite database.
