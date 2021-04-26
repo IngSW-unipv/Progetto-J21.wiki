@@ -38,7 +38,7 @@ L' _ElectronicTicketingSystem_ deve consentire:
 
 ***
 
-## 2. **Requisiti di dominio**
+## 3. **Requisiti di dominio**
 
 * L' _ElectronicTicketingSystem_ permette la vendita di diversi titoli di viaggio:
 
