@@ -35,7 +35,10 @@ L' _ElectronicTicketingSystem_ deve consentire:
 * Sviluppo di un sistema distribuito che consenta il controllo di emettitrici multiple
 
 
-> 2.3 Requisiti di dominio
+
+***
+
+## 2. **Requisiti di dominio**
 
 * L' _ElectronicTicketingSystem_ permette la vendita di diversi titoli di viaggio:
 
