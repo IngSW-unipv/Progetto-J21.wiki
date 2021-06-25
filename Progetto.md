@@ -7,3 +7,7 @@ Oltre alla sistemazione di alcuni metodi, le principali modifiche rispetto alla 
 
 ![](https://github.com/IngSW-unipv/Progetto-J21/blob/main/images/UC1_vers2.png)
 
+### Diagramma delle classi UML relativo al caso d'uso **UC2: Convalida Biglietto**
+
+![](https://github.com/IngSW-unipv/Progetto-J21/blob/main/images/UC2_convalida.png)
+
