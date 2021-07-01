@@ -2,7 +2,7 @@
 
 **Ticket Machine:** E' l'interfaccia fisica simulata, che permette al viaggiatore di acquistare biglietti cartacei e di pagare secondo i metodi di pagamento previsti e al controllore di controllare la validità dei biglietti.
 
-**Web Application:** E' l'interfaccia virtuale, permette al viaggiatore di acquistare i biglietti tramite pagamento simulato con carta di credito; prevede anche un'area riservata accessibile al controllore tramite login per il controllo di validità dei titoli di viaggio.
+**City Bus Tickets Online Shop:** E' l'interfaccia virtuale, permette al viaggiatore di acquistare i biglietti tramite pagamento simulato con carta di credito e di convalidarli.
 
 **Traveler:** E' il cliente che vuole acquistare il titolo di viaggio e/o convalidare il proprio biglietto.
 
@@ -12,7 +12,7 @@
 
 **Sale Line Item:** E' la singola componente di una procedura di vendita, caratterizzata da un tipo, un ID univoco e altre informazioni specifiche del titolo di viaggio di cui fa riferimento.
 
-**Sold Register:** E' il registro del sistema che contiene un elenco di tutti i titoli di viaggio venduti sia tramite la Ticket Machine sia tramite la Web Application.
+**Sold Register:** E' il registro del sistema che contiene un elenco di tutti i titoli di viaggio venduti sia tramite la Ticket Machine sia tramite il City Bus Tickets Online Shop.
 
 **Payment:** E' una procedura di pagamento. Il sistema prevede la simulazione di due metodi di pagamento:
 * **_Cash Payment:_** pagamento in contanti, che prevede la simulazione dell'erogazione del resto in vari tagli di banconote e monete
