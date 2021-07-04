@@ -31,7 +31,7 @@ L' _ElectronicTicketingSystem_ deve consentire:
 
 > 2.2 Requisiti organizzativi
 
-* Sviluppo di un DataBase per garantire la persistenza dei dati relativi ai titoli di viaggio acquistati: il DataBase memorizza, per ogni titolo di viaggio, il timestamp della procedura di acquisto, la quantità, il tipo di biglietto e il relativo ID e la sua eventuale convalida
+* Sviluppo di un DataBase per garantire la persistenza dei dati relativi ai titoli di viaggio acquistati: il DataBase memorizza, per ogni titolo di viaggio, la quantità, il tipo di biglietto e il relativo ID e la sua eventuale convalida (ID e durata).
 * Sviluppo di un sistema distribuito che consenta il controllo di emettitrici multiple
 
 
