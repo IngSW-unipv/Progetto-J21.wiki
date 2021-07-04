@@ -25,7 +25,7 @@ L' _ElectronicTicketingSystem_ deve consentire:
 ## 2. **Requisiti non funzionali**
 > 2.1 Requisiti del prodotto
 
-* L' _ElectronicTicketingSystem_ deve garantire la stampa delle informazioni relative ai titoli di viaggio acquistati entro 1 minuto dalla ricezione del pagamento
+* L' _ElectronicTicketingSystem_ deve garantire la stampa delle informazioni relative ai titoli di viaggio acquistati entro 20 secondi dalla ricezione del pagamento
 * L' _ElectronicTicketingSystem_ deve garantire che le informazioni relative alla procedura di acquisto siano memorizzate 
 * L' _ElectronicTicketingSystem_ deve garantire che il pagamento sia stato effettuato correttamente prima di stampare le informazioni relative ai titioli di viaggio
 
@@ -45,9 +45,9 @@ L' _ElectronicTicketingSystem_ deve consentire:
 
 _Corsa Singola_ : consente un singolo utilizzo; il biglietto è valido fino a un'ora dopo la sua convalida.
 
-_Carnet_ : consente x utilizzi; il singolo biglietto del carnet è valido fino a un'ora dopo la sua convalida.
+_Carnet_ : consente 10 utilizzi; il singolo biglietto del carnet è valido fino a un'ora dopo la sua convalida.
 
-_Abbonamento_ : consente illimitati utilizzi dalla prima convalida fino al tempo prestabilito dalla sua durata; ha durata minima di 30 giorni.
+_Bus Pass_ : consente una sola convalida della durata di 24 ore.
 
 
 
