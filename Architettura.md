@@ -4,7 +4,7 @@ Il progetto è stato realizzato seguendo lo schema architetturale **MVC** _(Mode
 Per la parte web del sistema, ovvero il _City Bus Online Shop_, l'architettura è di tipo client-server con tecnologia di comunicazione basata sul protocollo HTTP e sull'uso delle Servlet Java (attraverso la libreria _Jetty_).
 
 ## Moduli del sistema
-Il sistema presenta due package principali: un package _src/main/java_ che contiene tutta la logica di funzionamento del sistema stesso e un package _src/main/resources_ che contiene semplicemente tutti i template HTML usati per l'interfaccia web.
+Il sistema presenta due package principali: un package _src/main/java_ che contiene tutta la logica di funzionamento del sistema stesso e un package _src/main/resources_ che contiene tutti i template HTML usati per l'interfaccia web.
 
 Il package _java_ è a sua volta suddiviso in tre sotto package per evidenziare il tipo di architettura scelta:
 ### Model
