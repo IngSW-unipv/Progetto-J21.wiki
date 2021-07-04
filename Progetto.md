@@ -13,3 +13,5 @@ Oltre alla sistemazione di alcuni metodi, le principali modifiche rispetto alla 
 
 ### Diagramma delle classi UML relativo al caso d'uso **UC3: Controllo Biglietto**
 ![](https://github.com/IngSW-unipv/Progetto-J21/blob/main/images/UC3_controllo.png)
+
+### Diagramma delle classi UML complessivo del sistema
