@@ -1,6 +1,6 @@
 # Modello di dominio per l'_**ElectronicTicketingSystem**_
 
-![](https://github.com/IngSW-unipv/Progetto-J21/blob/main/images/ModelloDominio_2.png)
+![](https://github.com/IngSW-unipv/Progetto-J21/blob/main/images/MODELLO_DOMINIO.png)
 
 Astrazione iniziale degli elementi reali del dominio. 
 
