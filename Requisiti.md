@@ -66,3 +66,8 @@ _Carnet_ : consente 10 utilizzi; il singolo biglietto del carnet è valido fino 
 
 _Abbonamento_ : consente illimitati utilizzi dalla prima convalida fino al tempo prestabilito dalla sua durata (30 giorni); se convalidato, l'orario di scadenza è calcolato sommando all'istante attuale 24 ore.
 
+* La procedura di controllo della validità di un titolo di viaggio è realizzata tramite la verifica che l'istante attuale sia minore dell'orario di scadenza calcolato in fase di convalida.
+* Le modalità di pagamento previste sono simulate.
+_Contanti_ : viene simulata l'immissione di una certa cifra da parte del viaggiatore e la conseguente erogazione di resto in vari tgli di monete e banconote
+_Carta di credito_ : viene simulato il pagamento considerando che vada a buon fine ogni volta che la data di scadenza, il numero di carta e il CVV siano formalmente validi.
+
