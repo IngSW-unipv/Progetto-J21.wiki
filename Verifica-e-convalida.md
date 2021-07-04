@@ -1,4 +1,4 @@
-All'interno del progetto abbiamo inserito un package apposito per effettuare i test(electronicticketingsystem.model.TestJunit;). I test vengono effettuati tramite JUnit 5.
+All'interno del progetto abbiamo inserito un package apposito per effettuare i test (electronicticketingsystem.model.TestJunit). I test vengono effettuati tramite JUnit 4.
 
 La classe sottoposta a test è la classe Sale; avremo quindi una classe SaleTest con all'interno diversi metodi di testing.
 
@@ -11,7 +11,7 @@ La classe sottoposta a test è la classe Sale; avremo quindi una classe SaleTest
                                    aspettiamo TicketTypeNotExistingException. 
 
 * **quantityTest()**: Tramite questo metodo controlliamo se la verifica sulla quantità venga effettuata correttamente. Il sistema dovrebbe accettare 
-                      valori compresi in nel range [0,10]; nel caso vengano inseriti valori non corretti viene lanciata una InvalidQuantityException. Nel 
+                      quantità maggiori di 0; nel caso vengano inseriti valori non corretti viene lanciata una InvalidQuantityException. Nel 
                       metodo di test forziamo quindi l'inserimento con una quantità al di fuori del range prestabilito.
 
 * **setCompletedTest()**: Questo metodo segue l'intera procedura di acquisto e pagamento; lo scopo del test è verificare che, inserendo input corretti, 
@@ -23,23 +23,21 @@ La classe sottoposta a test è la classe Sale; avremo quindi una classe SaleTest
 
 
 
-Durante la creazione del progetto sono state ideate anche delle eccezioni apposite per verificare il corretto funzionamento del progetto.L'eccezioni sono tutte raggruppate in un apposito package,electronicticketingsystem.model.util.exceptions, e estendo tutte la classe Exception di Java; ogni eccezione è stata creata con un  specifico messaggio , in modo da poter facilmente verificare dove sia presente un errore.
+Durante la creazione del progetto sono state ideate anche delle eccezioni apposite per verificare il corretto funzionamento del progetto. Le eccezioni sono tutte raggruppate in un apposito package, electronicticketingsystem.model.util.exceptions, e estendono tutte la classe Exception di Java; ogni eccezione è stata creata con uno  specifico messaggio , in modo da poter facilmente verificare dove sia presente un errore.
 
-1. _InvalidAmountException_: viene lanciata nel momento in cui, all'atto del pagamento, vengano inseriti meno soldi rispetto al totale da pagare; evita 
+1. _InvalidAmountException_: viene lanciata nel momento in cui, all'atto del pagamento, il totale da pagare risulti un valore minore o uguale a 0.0; evita 
                              che, in caso di errore, il pagamento vada a buon fine e i biglietti vengano ugualmente venduti.
 
-2. _InvalidQuantityException_: Al momento dell'acquisto viene verificato che la quantità inserita di biglietti rientri nel range prestabilito; nel nostro 
-                               caso impostato tra 0 e 10.
+2. _InvalidQuantityException_: Al momento dell'acquisto viene verificato che la quantità inserita di biglietti rientri nel range prestabilito, ovvero che sia un valore maggiore o uguale a 0.
 
 3. _NotEnoughAccessesException_: Al momento della convalida è necessario verificare che il biglietto sia ancora valido. Ogni tipo di biglietto ha un 
                                 numero di utilizzi massimo, di conseguenza non può essere validato più di quel numero.
 
-4. _PaymentNotCompletedException_: Questa eccezione viene lanciata nel caso in cui un pagamento non vada a buon fine; Principalmente viene lanciata se, 
-                                   al momento di pagamento elettronico, la carta inserita non è valida.
+4. _PaymentNotCompletedException_: Questa eccezione viene lanciata nel caso in cui un pagamento non vada a buon fine: nel caso di pagamento in contanti, viene lanciata se il denaro inserito dall'utente non è sufficiente; nel caso di pagamento con carta di credito, è sollevata se il numero di carta non è lungo 16 cifre, se il CVV non è lungo 3 cifre o se la carta risulta scaduta.
 
 5. _TicketNotFoundException_: Al momento della convalida è necessario verificare che l'ID inserito appartenga ad un biglietto venduto. In caso contrario 
                               viene lanciata questa eccezione.
 
 6. _TicketTypeNotExistingException_: Avendo un catalogo di biglietti a disposizione è necessario verificare che il tipo di biglietto da acquistare 
                                      rientri nella scelta. Nel nostro sistema vengono accettati 3 tipi di biglietti, l'eccezione verifica che il tipo sia 
-                                     compreso tra 0 e 2, altrimenti stampa un messaggio di errore. 
+                                     compreso tra 1 e 3, altrimenti stampa un messaggio di errore. 
