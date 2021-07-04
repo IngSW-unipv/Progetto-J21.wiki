@@ -1,4 +1,5 @@
 # **Fase di progettazione architetturale**
+## Stile architetturale
 Il progetto è stato realizzato seguendo lo schema architetturale **MVC** _(Model-View-Controller)_ per separare il più possibile l'elaborazione dei dati dalle loro modalità di visualizzazione, in quanto il sistema prevede un'interfaccia testuale per l'interazione da console e un'interfaccia web based per l'acquisto e la convalida dei titoli di viaggio dallo shop online. Questo tipo di architettura permetterebbe di sostituire l'attuale interfaccia testuale con una grafica modificando solo il contenuto del package View (e richiamando nelle classi per la gestione della GUI i metodi definiti nel Controller); inoltre, il sistema prevede un'ulteriore separazione tra interfaccia dedicata al viaggiatore e interfaccia dedicata al controllore tramite l'utilizzo di due classi Controller differenti.
 
 Per la parte web del sistema, ovvero il _City Bus Online Shop_, l'architettura è di tipo client-server con tecnologia di comunicazione basata sul protocollo HTTP e sull'uso delle Servlet Java (attraverso la libreria _Jetty_).
