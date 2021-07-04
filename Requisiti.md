@@ -45,9 +45,12 @@ L' _ElectronicTicketingSystem_ deve consentire:
 * Sviluppo di un sistema distribuito sottoforma di web application che consenta il controllo di emettitrici multiple, garantendo al viaggiatore di poter acquistare e convalidare titoli di viaggio dallo shop online. 
 * L'interazione tra client e server deve sfruttare il protocollo HTTP.
 * I linguaggi utilizzati in fase di sviluppo sono Java e HTML (integrato con script JavaScript e annotazioni di stile CSS).
+* Il _City Bus Online Shop_ deve poter essere utilizzabile da tutti i principali browser web moderni e deve risultare comprensibile anche su schermi piccoli e riducendo le dimensioni della scheda (adattabilità).
+* Sviluppo di un interfaccia testuale (_Ticket Machine_) per l'interazione con cliente e controllore da console; anche questa interfaccia deve risultare immediatamente comprensibile e utilizzabile dagli utenti finali.
 
-
-
+> 2.3 Requisiti esterni
+* L' _ElectronicTicketingSystem_ non deve rivelare al controllore che effettua il controllo del titolo di viaggio nessun dato relativo all'utente.
+* Perchè il controllore possa utilizzare il sistema, il suo username e la sua password devono essere stati memorizzati nella sezione dedicata del DataBase in fase di abilitazione.
 
 
 ***
@@ -59,6 +62,7 @@ L' _ElectronicTicketingSystem_ deve consentire:
 
 _Corsa Singola_ : consente un singolo utilizzo; il biglietto è valido fino a un'ora dopo la sua convalida.
 
-_Carnet_ : consente x utilizzi; il singolo biglietto del carnet è valido fino a un'ora dopo la sua convalida.
+_Carnet_ : consente 10 utilizzi; il singolo biglietto del carnet è valido fino a un'ora dopo la sua convalida.
 
-_Abbonamento_ : consente illimitati utilizzi dalla prima convalida fino al tempo prestabilito dalla sua durata; ha durata minima di 30 giorni.
+_Abbonamento_ : consente illimitati utilizzi dalla prima convalida fino al tempo prestabilito dalla sua durata (30 giorni); se convalidato, l'orario di scadenza è calcolato sommando all'istante attuale 24 ore.
+
