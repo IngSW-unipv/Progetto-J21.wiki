@@ -1,6 +1,6 @@
 # **Fase di progettazione architetturale**
 ## Stile architetturale
-Il progetto è stato realizzato seguendo lo schema architetturale **MVC** _(Model-View-Controller)_ per separare il più possibile l'elaborazione dei dati dalle loro modalità di visualizzazione, in quanto il sistema prevede un'interfaccia testuale per l'interazione da console e un'interfaccia web based per l'acquisto e la convalida dei titoli di viaggio dallo shop online. Questo tipo di architettura permetterebbe di sostituire l'attuale interfaccia testuale con una grafica modificando solo il contenuto del package View (e richiamando nelle classi per la gestione della GUI i metodi definiti nel Controller); inoltre, il sistema prevede un'ulteriore separazione tra interfaccia dedicata al viaggiatore e interfaccia dedicata al controllore tramite l'utilizzo di due classi Controller differenti.
+Il progetto è stato realizzato seguendo lo schema architetturale **MVC** _(Model-View-Controller)_ per separare il più possibile l'elaborazione dei dati dalle loro modalità di visualizzazione, in quanto il sistema prevede un'interfaccia testuale per l'interazione da console e un'interfaccia web based per l'acquisto e la convalida dei titoli di viaggio dallo shop online. Questo tipo di architettura permetterebbe di sostituire l'attuale interfaccia testuale con una grafica modificando solo il contenuto del package _View_ (e richiamando nelle classi per la gestione della GUI i metodi definiti nel _Controller_); inoltre, il sistema prevede un'ulteriore separazione tra interfaccia dedicata al viaggiatore e interfaccia dedicata al controllore tramite l'utilizzo di due classi _Controller_ differenti.
 
 Per la parte web del sistema, ovvero il _City Bus Online Shop_, l'architettura è di tipo client-server con tecnologia di comunicazione basata sul protocollo HTTP e sull'uso delle Servlet Java (attraverso la libreria _Jetty_).
 
@@ -26,3 +26,8 @@ Contiene gli elementi relativi all'interfaccia utente del sistema.
 
 ### Controller
 Contiene gli elementi che fanno da interfaccia tra il _Model_ e la _View_ del sistema; essendoci due separate interfacce testuali dedicate alle due categorie di utilizzatori del sistema, sono previsti due diversi controller (**Ticket Inspector** e **Ticket Machine**) che gestiscono separatamente le due UI richiamando gli opportuni elementi della logica applicativa contenuti nel package _Model_.
+
+## Punti di variazione ed evoluzione
+Il sistema potrebbe supportare in una versione successiva un'interfaccia utente grafica, la cui implementazione risulterebbe facilitata dalla separazione tra elaborazione e visualizzazione dei dati offerta dall'architettura scelta.
+
+Analogamente, aggiungere una diversa modalità di pagamento o un nuovo tipo di titolo di viaggio richiederebbe di modificare il contenuto dell'opportuno sotto package del _Model_ e i metodi del _Controller_ che gestiscono l'interazione, con modifiche minime al contenuto del packege _View_.
