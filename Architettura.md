@@ -1,0 +1,20 @@
+# **Fase di progettazione architetturale**
+Il progetto è stato realizzato seguendo lo schema architetturale **MVC** _(Model-View-Controller)_ per separare il più possibile l'elaborazione dei dati dalle loro modalità di visualizzazione, in quanto il sistema prevede un'interfaccia testuale per l'interazione da console e un'interfaccia web based per l'acquisto e la convalida dei titoli di viaggio dallo shop online. Questo tipo di architettura permetterebbe di sostituire l'attuale interfaccia testuale con una grafica modificando solo il contenuto del package View (e richiamando nelle classi per la gestione della GUI i metodi definiti nel Controller); inoltre, il sistema prevede un'ulteriore separazione tra interfaccia dedicata al viaggiatore e interfaccia dedicata al controllore tramite l'utilizzo di due classi Controller differenti.
+
+Per la parte web del sistema, ovvero il _City Bus Online Shop_, l'architettura è di tipo client-server con tecnologia di comunicazione basata sul protocollo HTTP e sull'uso delle Servlet Java (attraverso la libreria _Jetty_).
+
+## Moduli del sistema
+Il sistema presenta due package principali: un package _src/main/java_ che contiene tutta la logica di funzionamento del sistema stesso e un package _src/main/resources_ che contiene semplicemente tutti i template HTML usati per l'interfaccia web.
+
+Il package _java_ è a sua volta suddiviso in tre sotto package per evidenziare il tipo di architettura scelta:
+### Model
+Contiene gli elementi della logica applicativa del sistema. A sua volta è diviso in:
+* **Server**: contiene gli elementi necessari al funzionamento dell'applicazione web
+* **testerMain**: contiene le classi contenenti il metodo main per eseguire l'applicazione, una per l'esecuzione dell'interfaccia testuale e una per l'esecuzione dell'interfaccia web
+* **TestJunit**: contiene la classe di test realizzata con il supporto della libreria JUnit 4
+* **Util**: contiene una serie di sotto package che includono le classi alla base della descrizione logica del dominio in cui il sistema opera:
+   * **Exceptions**: tutte le eccezioni utilizzate per il test del funzionamento del sistema e per la gestione di situazioni di errore
+   * **Payment**: classi per l'implementazione dei vari metodi di pagamento dei titoli di viaggio
+   * **Sale**: classi usate per la definizione di una procedura di vendita e per la persistenza dei relativi dati una volta conclusa (all'atto della ricezione del pagamento)
+   * **Ticket**: classi che descrivono i titoli di viaggio offerti dal sistema (compreso il catalogo in cui sono raccolti)
+   * **Validation**: classi per l'implementazione delle procedure di convalida (e successivo controllo) di un titolo di viaggio
