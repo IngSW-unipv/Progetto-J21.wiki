@@ -10,7 +10,6 @@ Il sistema presenta due package principali: un package _src/main/java_ che conti
 Il package _java_ è a sua volta suddiviso in tre sotto package per evidenziare il tipo di architettura scelta:
 ### Model
 Contiene gli elementi della logica applicativa del sistema. A sua volta è diviso in:
-* **Server**: contiene gli elementi necessari al funzionamento dell'applicazione web
 * **testerMain**: contiene le classi contenenti il metodo main per eseguire l'applicazione, una per l'esecuzione dell'interfaccia testuale e una per l'esecuzione dell'interfaccia web
 * **TestJunit**: contiene la classe di test realizzata con il supporto della libreria JUnit 4
 * **Util**: contiene una serie di sotto package che includono le classi alla base della descrizione logica del dominio in cui il sistema opera:
@@ -19,3 +18,11 @@ Contiene gli elementi della logica applicativa del sistema. A sua volta è divis
    * **Sale**: classi usate per la definizione di una procedura di vendita e per la persistenza dei relativi dati una volta conclusa (all'atto della ricezione del pagamento)
    * **Ticket**: classi che descrivono i titoli di viaggio offerti dal sistema (compreso il catalogo in cui sono raccolti)
    * **Validation**: classi per l'implementazione delle procedure di convalida (e successivo controllo) di un titolo di viaggio
+
+### View
+Contiene gli elementi relativi all'interfaccia utente del sistema.
+* **Server**: le classi relative all'interfaccia web e alla sua gestione
+* **UI**: le classi relative all'interfaccia utente testuale, una dedicata al viaggiatore e una dedicata al controllore
+
+### Controller
+Contiene gli elementi che fanno da interfaccia tra il _Model_ e la _View_ del sistema; essendoci due separate interfacce testuali dedicate alle due categorie di utilizzatori del sistema, sono previsti due diversi controller (**Ticket Inspector** e **Ticket Machine**) che gestiscono separatamente le due UI richiamando gli opportuni elementi della logica applicativa contenuti nel package _Model_.
