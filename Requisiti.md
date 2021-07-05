@@ -11,7 +11,7 @@ Il _Traveler_ deve poter:
 * effettuare acquisti multipli
 * scegliere il tipo di pagamento tra quelli previsti
 * pagare il totale dovuto
-* covalidare i titoli di viaggio acquistati
+* convalidare i titoli di viaggio acquistati
 
 > 1.2 Requisiti di sistema
 
