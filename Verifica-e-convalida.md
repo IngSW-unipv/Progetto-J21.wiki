@@ -20,6 +20,9 @@ La classe sottoposta a test è la classe Sale; avremo quindi una classe SaleTest
 * **paymentNotCompletedTest()**: Il metodo verifica che, nel caso in cui venga inserito un ammontare di soldi minori del totale da pagare, il sistema 
                                  lanci un'apposita eccezione,PaymentNotCompletedException, e non mandi a buon fine il pagamento e la conseguente stampa 
                                  dei biglietti.
+* **creditCardPaymentTest()**: Il metodo verifica più nel dettaglio il corretto funzionamento del pagamento elettronico. Nel momento in cui vengono 
+                               inseriti i dati di una carta il sistema controlla che il numero sia di 16 cifre, la carta non sia scaduta e il CVV sia di 
+                               3 cifre; in caso contrario lancia la PaymentNotCompletedException.
 
 
 
