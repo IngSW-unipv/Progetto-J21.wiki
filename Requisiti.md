@@ -13,7 +13,7 @@ Il _Traveler_ deve poter:
 * pagare il totale dovuto
 * covalidare i titoli di viaggio acquistati
 
-> 1.1 Requisiti di sistema
+> 1.2 Requisiti di sistema
 
 L' _ElectronicTicketingSystem_ deve consentire:
 * l'acquisto multiplo di titoli di viaggio
